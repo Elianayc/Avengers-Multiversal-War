@@ -28,12 +28,6 @@ Visualización del motor de combate en vivo interactuando con la API oficial: re
   </a>
 </p>
 
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=qKYB2739Z0I">▶ Ver demostración de la Batalla Final en YouTube</a>
-  ·
-  <a href="https://github.com/Elianayc/Avengers-Multiversal-War/blob/main/docs/R9/final_battle.mp4">Video MP4 en el repositorio</a>
-</p>
-
 ## Alcance y Autoría Técnica
 
 En este proyecto asumí el liderazgo técnico integral, la arquitectura de integración y el desarrollo de punta a punta de los dos módulos centrales del sistema:
